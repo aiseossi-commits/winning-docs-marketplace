@@ -10,7 +10,9 @@
 
 ## 운전은 내가, 길 안내는 위닝독스가
 
-한 번에 초안을 받을 수 있습니다. 하지만 상대와 나눈 대화, 현장에서 겪은 일, 실제로 지킬 수 있는 약속은 내가 가장 잘 압니다. **초안을 읽고 어긋난 곳을 짚어 주는 대화가 문서를 바꿉니다.**
+**한 번에 한 가지씩, 아직 정하지 않은 것만 묻습니다.** 추천과 근거를 먼저 보고 직접 고르거나, 원하는 단계만 맡길 수 있습니다. 여러 곳에 보낼 때도 수신처별로 따로 결정합니다.
+
+이미 정한 내용은 그대로 이어갑니다. 초안까지 한 번에 받으려면 방향과 구성까지 맡겨 주세요. 어느 단계까지 맡겨도 대안 비교와 근거 검토는 계속합니다.
 
 | 단계 | 위닝독스가 하는 일 | 내가 정할 일 |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ claude plugin install winning-docs --marketplace https://github.com/aiseossi-com
 
 Winning Docs is a Korean-first Claude skill for proposals, business plans and grant applications. It helps you answer two questions from the reader’s perspective. **Why this proposal? Why your team?**
 
-You steer. Winning Docs recommends a direction, explains why and offers alternatives. Bring a brief or a rough draft. Tell Claude what the reader cares about, what you can prove and where the draft misses the point. If the goal still holds, keep it and ask for a different approach to just that section. The skill includes editing and layout guidance tailored to Korean documents.
+Winning Docs asks about one open decision at a time, with a recommendation and alternatives. Delegate as much as you like for each recipient. To get a draft in one pass, explicitly delegate the direction and outline too. Bring a brief or a rough draft. Tell Claude what the reader cares about, what you can prove and where the draft misses the point. If the goal still holds, keep it and ask for a different approach to just that section. The skill includes editing and layout guidance tailored to Korean documents.
 
 **Install in Claude Chat**
 
