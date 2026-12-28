@@ -23,6 +23,8 @@
 
 ## 설치
 
+**Claude 일반 채팅**
+
 1. [Claude 플러그인](https://claude.ai/plugins)에서 **추가 → 마켓플레이스 추가 → 저장소에서 추가** 선택
 2. 아래 주소를 붙여 넣고 **자동으로 동기화**를 켠 뒤 **동기화** 선택
 
@@ -33,7 +35,18 @@
 3. **Winning docs → 추가** 선택
 4. 새 채팅에서 `/` 입력 후 `winning-docs` 검색·선택
 
-처음엔 공고나 초안, 메모 중 있는 것부터 첨부하세요. 이어서 고칠 때는 같은 대화에서 피드백을 남기세요. 새 대화에서 다시 시작한다면 직전본과 이미 결정한 사항을 함께 보내세요.
+**첫 대화**에는 공고나 초안, 메모 중 있는 것부터 첨부하세요. 이어서 고칠 때는 같은 대화에서 피드백을 남기세요. 새 대화에서 다시 시작한다면 직전본과 이미 결정한 사항을 함께 보내세요.
+
+<details>
+<summary>Claude Code에서만 설치하려면 · Claude Code CLI</summary>
+
+터미널에서 아래 명령을 실행하세요. 이 명령은 Claude Code용입니다. 일반 채팅에서 쓰려면 위 절차를 따라 주세요.
+
+```sh
+claude plugin install winning-docs --marketplace https://github.com/aiseossi-commits/winning-docs-marketplace.git
+```
+
+</details>
 
 [철학과 여섯 원칙](plugins/winning-docs/skills/winning-docs/SKILL.md) · [한국어 윤문](plugins/winning-docs/skills/winning-docs/references/polish-ko.md) · [문서 디자인](plugins/winning-docs/skills/winning-docs/references/design.md) · [Claude 공식 안내](https://claude.com/docs/plugins/overview)
 
