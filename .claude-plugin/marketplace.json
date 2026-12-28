@@ -4,13 +4,13 @@
     "name": "Winning Docs"
   },
   "metadata": {
-    "description": "위닝독스(Winning Docs) — 선정·협업·후원 문서의 설득 방향, 단계별 인터뷰, 작성과 검토"
+    "description": "위닝독스 | 제안서·사업계획서·지원서에서 왜 이 제안인지, 왜 우리인지 함께 찾습니다. 추천안을 비교하고 대화로 방향을 정하세요. · Guided proposal writing in Korean"
   },
   "plugins": [
     {
       "name": "winning-docs",
       "source": "./plugins/winning-docs",
-      "description": "위닝독스(Winning Docs) — 선정·협업·후원 문서의 설득 방향, 단계별 인터뷰, 작성과 검토"
+      "description": "위닝독스 | 제안서·사업계획서·지원서에서 왜 이 제안인지, 왜 우리인지 함께 찾습니다. 추천안을 비교하고 대화로 방향을 정하세요. · Guided proposal writing in Korean"
     }
   ]
 }
